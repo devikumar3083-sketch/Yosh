@@ -1,0 +1,6 @@
+{
+  "name": "PagePanel",
+  "description": "Transform uploaded documents, notes, and photos into illustrated comic strips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
